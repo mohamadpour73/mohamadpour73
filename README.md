@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋 I'm hamed mohamadpour
 
-<!--
-**mohamadpour73/mohamadpour73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐧 Linux & Network enthusiast focused on Ubuntu Server and system administration.
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Ubuntu Server
+- Linux Command Line
+- Networking (TCP/IP, DNS, DHCP)
+- Bash scripting
+- SSH & Firewall (UFW)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+- Linux server configuration
+- Network services setup
+- Automation with Bash
+
+## 📂 Projects
+- Linux server setup
+- Network lab configs
+- Bash automation scripts
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/hamed-mohamadpour-65734b261
